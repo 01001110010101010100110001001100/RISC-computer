@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="test_basic_computer_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="test_basic_computer" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="151.401 ns"></ZoomEndTime>
+      <Cursor1Time time="29.600 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="163"></NameColumnWidth>
+      <ValueColumnWidth column_width="71"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="14" />
+   <wvobject fp_name="/test_basic_computer/clock_tb" type="logic">
+      <obj_property name="ElementShortName">clock_tb</obj_property>
+      <obj_property name="ObjectShortName">clock_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/test_basic_computer/reset_tb" type="logic">
+      <obj_property name="ElementShortName">reset_tb</obj_property>
+      <obj_property name="ObjectShortName">reset_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="group13" type="group">
+      <obj_property name="label">basic_computer</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/clock" type="logic">
+         <obj_property name="ElementShortName">clock</obj_property>
+         <obj_property name="ObjectShortName">clock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/reset" type="logic">
+         <obj_property name="ElementShortName">reset</obj_property>
+         <obj_property name="ObjectShortName">reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/instr_mem0_X_data_read" type="array">
+         <obj_property name="ElementShortName">instr_mem0_X_data_read[31:0]</obj_property>
+         <obj_property name="ObjectShortName">instr_mem0_X_data_read[31:0]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0_X_data_mem_addr_read" type="array">
+         <obj_property name="ElementShortName">processor0_X_data_mem_addr_read[15:0]</obj_property>
+         <obj_property name="ObjectShortName">processor0_X_data_mem_addr_read[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0_X_data_mem_addr_write" type="array">
+         <obj_property name="ElementShortName">processor0_X_data_mem_addr_write[15:0]</obj_property>
+         <obj_property name="ObjectShortName">processor0_X_data_mem_addr_write[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0_X_data_mem_data_write" type="array">
+         <obj_property name="ElementShortName">processor0_X_data_mem_data_write[15:0]</obj_property>
+         <obj_property name="ObjectShortName">processor0_X_data_mem_data_write[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0_X_data_mem_w_en" type="logic">
+         <obj_property name="ElementShortName">processor0_X_data_mem_w_en</obj_property>
+         <obj_property name="ObjectShortName">processor0_X_data_mem_w_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0_X_instr_mem_addr_read" type="array">
+         <obj_property name="ElementShortName">processor0_X_instr_mem_addr_read[7:0]</obj_property>
+         <obj_property name="ObjectShortName">processor0_X_instr_mem_addr_read[7:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/data_mem0_X_data_read" type="array">
+         <obj_property name="ElementShortName">data_mem0_X_data_read[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_mem0_X_data_read[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group17" type="group">
+      <obj_property name="label">instr_mem</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/instr_mem0/addr_read" type="array">
+         <obj_property name="ElementShortName">addr_read[7:0]</obj_property>
+         <obj_property name="ObjectShortName">addr_read[7:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/instr_mem0/data_read" type="array">
+         <obj_property name="ElementShortName">data_read[31:0]</obj_property>
+         <obj_property name="ObjectShortName">data_read[31:0]</obj_property>
+         <obj_property name="Radix">HEXRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/instr_mem0/mem_instr" type="array">
+         <obj_property name="ElementShortName">mem_instr[0:255][31:0]</obj_property>
+         <obj_property name="ObjectShortName">mem_instr[0:255][31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group31" type="group">
+      <obj_property name="label">processor</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/clock" type="logic">
+         <obj_property name="ElementShortName">clock</obj_property>
+         <obj_property name="ObjectShortName">clock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/reset" type="logic">
+         <obj_property name="ElementShortName">reset</obj_property>
+         <obj_property name="ObjectShortName">reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/instr_mem_data_read" type="array">
+         <obj_property name="ElementShortName">instr_mem_data_read[31:0]</obj_property>
+         <obj_property name="ObjectShortName">instr_mem_data_read[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/data_mem_data_read" type="array">
+         <obj_property name="ElementShortName">data_mem_data_read[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_mem_data_read[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/data_mem_addr_read" type="array">
+         <obj_property name="ElementShortName">data_mem_addr_read[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_mem_addr_read[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/data_mem_addr_write" type="array">
+         <obj_property name="ElementShortName">data_mem_addr_write[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_mem_addr_write[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/data_mem_data_write" type="array">
+         <obj_property name="ElementShortName">data_mem_data_write[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_mem_data_write[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/instr_mem_addr_read" type="array">
+         <obj_property name="ElementShortName">instr_mem_addr_read[7:0]</obj_property>
+         <obj_property name="ObjectShortName">instr_mem_addr_read[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/data_mem_w_en" type="logic">
+         <obj_property name="ElementShortName">data_mem_w_en</obj_property>
+         <obj_property name="ObjectShortName">data_mem_w_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/control_block0_X_w_en" type="logic">
+         <obj_property name="ElementShortName">control_block0_X_w_en</obj_property>
+         <obj_property name="ObjectShortName">control_block0_X_w_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0_X_zero_flag" type="logic">
+         <obj_property name="ElementShortName">ralu0_X_zero_flag</obj_property>
+         <obj_property name="ObjectShortName">ralu0_X_zero_flag</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/control_block0_X_pc_en" type="logic">
+         <obj_property name="ElementShortName">control_block0_X_pc_en</obj_property>
+         <obj_property name="ObjectShortName">control_block0_X_pc_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/control_block0_X_do_jump" type="logic">
+         <obj_property name="ElementShortName">control_block0_X_do_jump</obj_property>
+         <obj_property name="ObjectShortName">control_block0_X_do_jump</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group38" type="group">
+      <obj_property name="label">data_mem</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/data_mem0/clock" type="logic">
+         <obj_property name="ElementShortName">clock</obj_property>
+         <obj_property name="ObjectShortName">clock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/data_mem0/addr_read" type="array">
+         <obj_property name="ElementShortName">addr_read[15:0]</obj_property>
+         <obj_property name="ObjectShortName">addr_read[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/data_mem0/addr_write" type="array">
+         <obj_property name="ElementShortName">addr_write[15:0]</obj_property>
+         <obj_property name="ObjectShortName">addr_write[15:0]</obj_property>
+         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/data_mem0/data_write" type="array">
+         <obj_property name="ElementShortName">data_write[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_write[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/data_mem0/w_en" type="logic">
+         <obj_property name="ElementShortName">w_en</obj_property>
+         <obj_property name="ObjectShortName">w_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/data_mem0/data_read" type="array">
+         <obj_property name="ElementShortName">data_read[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_read[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group45" type="group">
+      <obj_property name="label">control_block</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/control_block0/opcode" type="array">
+         <obj_property name="ElementShortName">opcode[3:0]</obj_property>
+         <obj_property name="ObjectShortName">opcode[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/control_block0/zero_flag" type="logic">
+         <obj_property name="ElementShortName">zero_flag</obj_property>
+         <obj_property name="ObjectShortName">zero_flag</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/control_block0/ralu_w_en" type="logic">
+         <obj_property name="ElementShortName">ralu_w_en</obj_property>
+         <obj_property name="ObjectShortName">ralu_w_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/control_block0/pc_en" type="logic">
+         <obj_property name="ElementShortName">pc_en</obj_property>
+         <obj_property name="ObjectShortName">pc_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/control_block0/do_jump" type="logic">
+         <obj_property name="ElementShortName">do_jump</obj_property>
+         <obj_property name="ObjectShortName">do_jump</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/control_block0/data_mem_w_en" type="logic">
+         <obj_property name="ElementShortName">data_mem_w_en</obj_property>
+         <obj_property name="ObjectShortName">data_mem_w_en</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group60" type="group">
+      <obj_property name="label">ralu</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/clock" type="logic">
+         <obj_property name="ElementShortName">clock</obj_property>
+         <obj_property name="ObjectShortName">clock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/opcode" type="array">
+         <obj_property name="ElementShortName">opcode[3:0]</obj_property>
+         <obj_property name="ObjectShortName">opcode[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/addr_operand0" type="array">
+         <obj_property name="ElementShortName">addr_operand0[3:0]</obj_property>
+         <obj_property name="ObjectShortName">addr_operand0[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/addr_operand1" type="array">
+         <obj_property name="ElementShortName">addr_operand1[3:0]</obj_property>
+         <obj_property name="ObjectShortName">addr_operand1[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/w_en" type="logic">
+         <obj_property name="ElementShortName">w_en</obj_property>
+         <obj_property name="ObjectShortName">w_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/addr_result" type="array">
+         <obj_property name="ElementShortName">addr_result[3:0]</obj_property>
+         <obj_property name="ObjectShortName">addr_result[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/data_mem_data_read" type="array">
+         <obj_property name="ElementShortName">data_mem_data_read[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_mem_data_read[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/instr_value" type="array">
+         <obj_property name="ElementShortName">instr_value[15:0]</obj_property>
+         <obj_property name="ObjectShortName">instr_value[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/operand0" type="array">
+         <obj_property name="ElementShortName">operand0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">operand0[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/result" type="array">
+         <obj_property name="ElementShortName">result[15:0]</obj_property>
+         <obj_property name="ObjectShortName">result[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/zero_flag" type="logic">
+         <obj_property name="ElementShortName">zero_flag</obj_property>
+         <obj_property name="ObjectShortName">zero_flag</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/operand1" type="array">
+         <obj_property name="ElementShortName">operand1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">operand1[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0_X_operand1" type="array">
+         <obj_property name="ElementShortName">register_file0_X_operand1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">register_file0_X_operand1[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/alu0_X_zero" type="logic">
+         <obj_property name="ElementShortName">alu0_X_zero</obj_property>
+         <obj_property name="ObjectShortName">alu0_X_zero</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group67" type="group">
+      <obj_property name="label">pc</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/PC0/clock" type="logic">
+         <obj_property name="ElementShortName">clock</obj_property>
+         <obj_property name="ObjectShortName">clock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/PC0/reset" type="logic">
+         <obj_property name="ElementShortName">reset</obj_property>
+         <obj_property name="ObjectShortName">reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/PC0/en" type="logic">
+         <obj_property name="ElementShortName">en</obj_property>
+         <obj_property name="ObjectShortName">en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/PC0/do_jump" type="logic">
+         <obj_property name="ElementShortName">do_jump</obj_property>
+         <obj_property name="ObjectShortName">do_jump</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/PC0/jump_value" type="array">
+         <obj_property name="ElementShortName">jump_value[7:0]</obj_property>
+         <obj_property name="ObjectShortName">jump_value[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/PC0/pc" type="array">
+         <obj_property name="ElementShortName">pc[7:0]</obj_property>
+         <obj_property name="ObjectShortName">pc[7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group77" type="group">
+      <obj_property name="label">register_file</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/clock" type="logic">
+         <obj_property name="ElementShortName">clock</obj_property>
+         <obj_property name="ObjectShortName">clock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/addr_operand0" type="array">
+         <obj_property name="ElementShortName">addr_operand0[3:0]</obj_property>
+         <obj_property name="ObjectShortName">addr_operand0[3:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/addr_operand1" type="array">
+         <obj_property name="ElementShortName">addr_operand1[3:0]</obj_property>
+         <obj_property name="ObjectShortName">addr_operand1[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/operand0" type="array">
+         <obj_property name="ElementShortName">operand0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">operand0[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/operand1" type="array">
+         <obj_property name="ElementShortName">operand1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">operand1[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/w_en" type="logic">
+         <obj_property name="ElementShortName">w_en</obj_property>
+         <obj_property name="ObjectShortName">w_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/addr_result" type="array">
+         <obj_property name="ElementShortName">addr_result[3:0]</obj_property>
+         <obj_property name="ObjectShortName">addr_result[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/data_write" type="array">
+         <obj_property name="ElementShortName">data_write[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_write[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre" type="array">
+         <obj_property name="ElementShortName">registre[0:15][15:0]</obj_property>
+         <obj_property name="ObjectShortName">registre[0:15][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group96" type="group">
+      <obj_property name="label">mux</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in0" type="array">
+         <obj_property name="ElementShortName">in0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in0[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in1" type="array">
+         <obj_property name="ElementShortName">in1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in1[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in2" type="array">
+         <obj_property name="ElementShortName">in2[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in2[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in3" type="array">
+         <obj_property name="ElementShortName">in3[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in3[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in4" type="array">
+         <obj_property name="ElementShortName">in4[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in4[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in5" type="array">
+         <obj_property name="ElementShortName">in5[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in5[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in6" type="array">
+         <obj_property name="ElementShortName">in6[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in6[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in7" type="array">
+         <obj_property name="ElementShortName">in7[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in7[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in8" type="array">
+         <obj_property name="ElementShortName">in8[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in8[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in9" type="array">
+         <obj_property name="ElementShortName">in9[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in9[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in10" type="array">
+         <obj_property name="ElementShortName">in10[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in10[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in11" type="array">
+         <obj_property name="ElementShortName">in11[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in11[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in12" type="array">
+         <obj_property name="ElementShortName">in12[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in12[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in13" type="array">
+         <obj_property name="ElementShortName">in13[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in13[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in14" type="array">
+         <obj_property name="ElementShortName">in14[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in14[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/in15" type="array">
+         <obj_property name="ElementShortName">in15[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in15[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/sel" type="array">
+         <obj_property name="ElementShortName">sel[3:0]</obj_property>
+         <obj_property name="ObjectShortName">sel[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/mux0/out" type="array">
+         <obj_property name="ElementShortName">out[15:0]</obj_property>
+         <obj_property name="ObjectShortName">out[15:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group102" type="group">
+      <obj_property name="label">alu</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/alu0/opcode" type="array">
+         <obj_property name="ElementShortName">opcode[3:0]</obj_property>
+         <obj_property name="ObjectShortName">opcode[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/alu0/operand0" type="array">
+         <obj_property name="ElementShortName">operand0[15:0]</obj_property>
+         <obj_property name="ObjectShortName">operand0[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/alu0/operand1" type="array">
+         <obj_property name="ElementShortName">operand1[15:0]</obj_property>
+         <obj_property name="ObjectShortName">operand1[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/alu0/result" type="array">
+         <obj_property name="ElementShortName">result[15:0]</obj_property>
+         <obj_property name="ObjectShortName">result[15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/alu0/zero" type="logic">
+         <obj_property name="ElementShortName">zero</obj_property>
+         <obj_property name="ObjectShortName">zero</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group106" type="group">
+      <obj_property name="label">reg_zero_flag</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/reg_zero_flag0/clock" type="logic">
+         <obj_property name="ElementShortName">clock</obj_property>
+         <obj_property name="ObjectShortName">clock</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/reg_zero_flag0/in" type="logic">
+         <obj_property name="ElementShortName">in</obj_property>
+         <obj_property name="ObjectShortName">in</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/reg_zero_flag0/out" type="logic">
+         <obj_property name="ElementShortName">out</obj_property>
+         <obj_property name="ObjectShortName">out</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group251" type="group">
+      <obj_property name="label">Reg</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[1]" type="array">
+         <obj_property name="ElementShortName">[1][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[1][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[2]" type="array">
+         <obj_property name="ElementShortName">[2][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[2][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[3]" type="array">
+         <obj_property name="ElementShortName">[3][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[3][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[4]" type="array">
+         <obj_property name="ElementShortName">[4][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[4][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[5]" type="array">
+         <obj_property name="ElementShortName">[5][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[5][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[6]" type="array">
+         <obj_property name="ElementShortName">[6][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[6][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[7]" type="array">
+         <obj_property name="ElementShortName">[7][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[7][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[8]" type="array">
+         <obj_property name="ElementShortName">[8][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[8][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[9]" type="array">
+         <obj_property name="ElementShortName">[9][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[9][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[10]" type="array">
+         <obj_property name="ElementShortName">[10][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[10][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[11]" type="array">
+         <obj_property name="ElementShortName">[11][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[11][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[12]" type="array">
+         <obj_property name="ElementShortName">[12][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[12][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[13]" type="array">
+         <obj_property name="ElementShortName">[13][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[13][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[14]" type="array">
+         <obj_property name="ElementShortName">[14][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[14][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[15]" type="array">
+         <obj_property name="ElementShortName">[15][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[15][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/test_basic_computer/dut/processor0/ralu0/register_file0/registre[0]" type="array">
+         <obj_property name="ElementShortName">[0][15:0]</obj_property>
+         <obj_property name="ObjectShortName">[0][15:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
